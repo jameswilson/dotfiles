@@ -13,21 +13,26 @@ export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-$(getconf DARWIN_USER_TEMP_DIR)}"
 # Move Composer home to XDG Base Directory Specification.
 export COMPOSER_HOME="${COMPOSER_HOME:-$XDG_CONFIG_HOME/composer}"
 
-# Helper function allows safely modifying $PATH environment variable.
+# Move a directory to the requested position in PATH without duplicates.
 function pathmunge() {
-  case ":${PATH}:" in
-    # Do not add the same path twice.
-    *:"$1":*)
-      ;;
-    *)
-      if [ "$2" = "after" ] ; then
-        # Append to $PATH.
-        PATH=$PATH:$1
-      else
-        # Prepend to $PATH.
-        PATH=$1:$PATH
-      fi
-  esac
+  local remaining=":$PATH:" before
+  while :; do
+    before="${remaining%%:"$1":*}"
+    [ "$before" = "$remaining" ] && break
+    remaining="$before:${remaining#*:"$1":}"
+  done
+  if [ "$remaining" = ":" ]; then
+    PATH="$1"
+    return
+  fi
+  remaining="${remaining#:}"
+  remaining="${remaining%:}"
+
+  if [ "$2" = "after" ]; then
+    PATH="$remaining:$1"
+  else
+    PATH="$1:$remaining"
+  fi
 }
 
 # Load tool configuration after defining shared variables and pathmunge.
