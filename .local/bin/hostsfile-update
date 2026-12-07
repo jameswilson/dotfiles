@@ -1,15 +1,32 @@
-#/bin/sh
+#!/bin/sh
 
 # Update hosts file using StevenBlack hosts.
-# Requires installation of Github repository ^ into folder ~/App/hosts
 
 set -e
-cd ~/App/hosts
+
+repo_dir="$HOME/App/Contrib/hosts"
+if [ ! -e "$repo_dir/.git" ]; then
+    mkdir -p "$HOME/App/Contrib"
+    git clone --depth 1 https://github.com/StevenBlack/hosts.git "$repo_dir"
+fi
+
+cd "$repo_dir"
 git checkout .
 git pull
 python3 updateHostsFile.py --auto --backup --extensions fakenews gambling --flush-dns-cache
-sudo mv /etc/hosts.adblock /etc/hosts.adblock.`date +%Y-%m-%d-%H-%M`
-sudo cp hosts /etc/hosts.adblock
-sudo rm -f /etc/hosts
-sudo ln -s /etc/hosts.adblock /etc/hosts
+
+# Preserve the current contents, including a symlink's target, before any changes.
+backup_dir=$(sudo mktemp -d "/etc/hosts.backup.$(date +%Y-%m-%d-%H-%M-%S).XXXXXX")
+sudo cp -pL /etc/hosts "$backup_dir/hosts"
+if [ -e /etc/hosts.adblock ]; then
+    sudo cp -pL /etc/hosts.adblock "$backup_dir/hosts.adblock"
+fi
+printf 'Hosts backup saved to %s/hosts\n' "$backup_dir"
+
+# Stage both replacements on the same filesystem, then rename them into place.
+sudo cp hosts "$backup_dir/hosts.adblock.new"
+sudo chmod 644 "$backup_dir/hosts.adblock.new"
+sudo ln -s /etc/hosts.adblock "$backup_dir/hosts.new"
+sudo mv -f "$backup_dir/hosts.adblock.new" /etc/hosts.adblock
+sudo mv -f "$backup_dir/hosts.new" /etc/hosts
 git checkout .
