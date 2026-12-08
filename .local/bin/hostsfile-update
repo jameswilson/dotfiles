@@ -13,7 +13,79 @@ fi
 cd "$repo_dir"
 git checkout .
 git pull
+if [ ! -e myhosts ]; then
+    printf '# Permanent custom hosts entries go here.\n# Live additions, including DDEV entries, are preserved separately.\n' > myhosts
+fi
 python3 updateHostsFile.py --auto --backup --extensions fakenews gambling --flush-dns-cache
+
+# Compare the live file with the last generated list, so removed DDEV entries
+# stay removed and old blocklist entries are not mistaken for custom entries.
+state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/hostsfile-update"
+mkdir -p "$state_dir"
+work_dir=$(mktemp -d "$state_dir/update.XXXXXX")
+trap 'rm -f "$work_dir/current" "$work_dir/generated" "$work_dir/merged"; rmdir "$work_dir"' 0
+trap 'exit 1' HUP INT TERM
+cp /etc/hosts "$work_dir/current"
+cp hosts "$work_dir/generated"
+python3 - "$work_dir/current" "$state_dir/generated-hosts" myhosts "$work_dir/generated" "$work_dir/merged" <<'PY'
+from pathlib import Path
+import sys
+
+current_path, previous_path, custom_path, generated_path, merged_path = map(Path, sys.argv[1:])
+current = current_path.read_text()
+previous = previous_path.read_text() if previous_path.exists() else ""
+custom = custom_path.read_text()
+generated = generated_path.read_text()
+local_header = "# Local entries retained by hostsfile-update."
+
+if not previous and "# Title: StevenBlack/hosts" in current:
+    sys.exit("Cannot identify old blocklist entries without the saved generated-hosts state; leaving /etc/hosts unchanged.")
+
+
+def entries(text):
+    return {
+        (fields[0].lower(), name.lower())
+        for line in text.splitlines()
+        if len(fields := line.split("#", 1)[0].split()) > 1
+        for name in fields[1:]
+    }
+
+
+def filter_lines(text, keep, keep_comment):
+    result = []
+    for line in text.splitlines():
+        content, separator, comment = line.partition("#")
+        fields = content.split()
+        if len(fields) < 2:
+            if keep_comment(line):
+                result.append(line)
+            continue
+        names = [name for name in fields[1:] if keep(fields[0].lower(), name.lower())]
+        if names:
+            if len(names) == len(fields) - 1:
+                result.append(line)
+            else:
+                result.append(fields[0] + " " + " ".join(names) + (" #" + comment if separator else ""))
+    return "\n".join(result) + "\n"
+
+
+previous_entries = entries(previous)
+custom_entries = entries(custom)
+custom_names = {name for address, name in custom_entries}
+previous_lines = set(previous.splitlines())
+local = filter_lines(
+    current,
+    lambda address, name: (address, name) not in previous_entries and name not in custom_names,
+    lambda line: bool(line.strip()) and line not in previous_lines and line != local_header,
+)
+local_names = {name for address, name in entries(local)}
+generated = filter_lines(
+    generated,
+    lambda address, name: name not in local_names and (name not in custom_names or (address, name) in custom_entries),
+    lambda line: True,
+)
+merged_path.write_text(local_header + "\n" + local + "\n" + generated)
+PY
 
 # Preserve the current contents, including a symlink's target, before any changes.
 backup_dir=$(sudo mktemp -d "/etc/hosts.backup.$(date +%Y-%m-%d-%H-%M-%S).XXXXXX")
@@ -24,9 +96,22 @@ fi
 printf 'Hosts backup saved to %s/hosts\n' "$backup_dir"
 
 # Stage both replacements on the same filesystem, then rename them into place.
-sudo cp hosts "$backup_dir/hosts.adblock.new"
+sudo cp "$work_dir/merged" "$backup_dir/hosts.adblock.new"
 sudo chmod 644 "$backup_dir/hosts.adblock.new"
-sudo ln -s /etc/hosts.adblock "$backup_dir/hosts.new"
+replace_link=true
+if [ -L /etc/hosts ] && [ "$(readlink /etc/hosts)" = /etc/hosts.adblock ]; then
+    replace_link=false
+else
+    sudo ln -s /etc/hosts.adblock "$backup_dir/hosts.new"
+fi
+if ! cmp -s "$work_dir/current" /etc/hosts; then
+    printf 'The hosts file changed during this update; leaving it unchanged. Please run hostsfile-update again.\n' >&2
+    exit 1
+fi
 sudo mv -f "$backup_dir/hosts.adblock.new" /etc/hosts.adblock
-sudo mv -f "$backup_dir/hosts.new" /etc/hosts
+if [ "$replace_link" = true ]; then
+    sudo mv -f "$backup_dir/hosts.new" /etc/hosts
+fi
+mv "$work_dir/generated" "$state_dir/generated-hosts"
+printf 'Permanent overrides: %s/myhosts\n' "$repo_dir"
 git checkout .
