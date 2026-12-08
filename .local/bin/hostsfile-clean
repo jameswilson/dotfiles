@@ -1,6 +1,3 @@
-#!/bin/bash
+#!/bin/sh
 
-sudo rm -f /etc/hosts
-sudo ln -s /etc/hosts.clean /etc/hosts
-
-echo "/etc/hosts file cleaned; run 'adblock-hosts' to block malicious hosts"
+exec "$(dirname "$0")/hostsfile-update" --mode clean "$@"

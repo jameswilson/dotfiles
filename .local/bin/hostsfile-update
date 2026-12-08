@@ -1,117 +1,292 @@
-#!/bin/sh
+#!/usr/bin/env python3
+"""Refresh or toggle ad blocking without discarding live hosts entries."""
 
-# Update hosts file using StevenBlack hosts.
-
-set -e
-
-repo_dir="$HOME/App/Contrib/hosts"
-if [ ! -e "$repo_dir/.git" ]; then
-    mkdir -p "$HOME/App/Contrib"
-    git clone --depth 1 https://github.com/StevenBlack/hosts.git "$repo_dir"
-fi
-
-cd "$repo_dir"
-git checkout .
-git pull
-if [ ! -e myhosts ]; then
-    printf '# Permanent custom hosts entries go here.\n# Live additions, including DDEV entries, are preserved separately.\n' > myhosts
-fi
-python3 updateHostsFile.py --auto --backup --extensions fakenews gambling --flush-dns-cache
-
-# Compare the live file with the last generated list, so removed DDEV entries
-# stay removed and old blocklist entries are not mistaken for custom entries.
-state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/hostsfile-update"
-mkdir -p "$state_dir"
-work_dir=$(mktemp -d "$state_dir/update.XXXXXX")
-trap 'rm -f "$work_dir/current" "$work_dir/generated" "$work_dir/merged"; rmdir "$work_dir"' 0
-trap 'exit 1' HUP INT TERM
-cp /etc/hosts "$work_dir/current"
-cp hosts "$work_dir/generated"
-python3 - "$work_dir/current" "$state_dir/generated-hosts" myhosts "$work_dir/generated" "$work_dir/merged" <<'PY'
+import argparse
+from collections import Counter
+from datetime import datetime
+import fcntl
+import hashlib
+import ipaddress
+import json
+import os
 from pathlib import Path
+import shutil
+import stat
+import subprocess
 import sys
-
-current_path, previous_path, custom_path, generated_path, merged_path = map(Path, sys.argv[1:])
-current = current_path.read_text()
-previous = previous_path.read_text() if previous_path.exists() else ""
-custom = custom_path.read_text()
-generated = generated_path.read_text()
-local_header = "# Local entries retained by hostsfile-update."
-
-if not previous and "# Title: StevenBlack/hosts" in current:
-    sys.exit("Cannot identify old blocklist entries without the saved generated-hosts state; leaving /etc/hosts unchanged.")
+import tempfile
+import uuid
 
 
-def entries(text):
-    return {
-        (fields[0].lower(), name.lower())
-        for line in text.splitlines()
-        if len(fields := line.split("#", 1)[0].split()) > 1
-        for name in fields[1:]
+HOSTS = Path("/etc/hosts")
+REPO = Path.home() / "App/Contrib/hosts"
+STATE_DIR = Path(os.environ.get("XDG_STATE_HOME", Path.home() / ".local/state")) / "hostsfile-update"
+MARKER = "# hostsfile-update generation: "
+LOCAL_HEADER = "# Local entries retained by hostsfile-update."
+
+
+class HostsError(Exception):
+    pass
+
+
+def stat_key(info):
+    return [info.st_dev, info.st_ino, info.st_mode, info.st_uid, info.st_gid,
+            info.st_size, info.st_mtime_ns, info.st_ctime_ns]
+
+
+def snapshot(path, optional=False):
+    """Check both the directory entry and its target while reading the contents."""
+    if optional and not os.path.lexists(path):
+        return None, None
+    before = path.lstat()
+    with path.open("rb") as source:
+        target = os.fstat(source.fileno())
+        if not stat.S_ISREG(target.st_mode):
+            raise HostsError(f"Not a regular file: {path}")
+        data = source.read()
+        after = os.fstat(source.fileno())
+    if (stat_key(before) != stat_key(path.lstat())
+            or stat_key(target) != stat_key(after)
+            or stat_key(after) != stat_key(path.stat())):
+        raise HostsError(f"{path} changed while being read; retry when hostname edits have finished.")
+    return data, {
+        "entry": stat_key(before), "target": stat_key(target),
+        "link": os.readlink(path) if stat.S_ISLNK(before.st_mode) else None,
+        "sha256": hashlib.sha256(data).hexdigest(),
     }
 
 
-def filter_lines(text, keep, keep_comment):
+def unchanged(path, expected):
+    if snapshot(path, optional=True)[1] != expected:
+        raise HostsError(f"{path} changed during this operation; no replacement was made. Retry when hostname edits have finished.")
+
+
+def parts(line):
+    content, separator, comment = line.partition("#")
+    fields = content.split()
+    if len(fields) < 2:
+        return None
+    try:
+        address = str(ipaddress.ip_address(fields[0]))
+    except ValueError:
+        return None
+    return address, fields, (" #" + comment if separator else "")
+
+
+def entries(text):
+    return {(item[0], name.lower()) for line in text.splitlines()
+            if (item := parts(line)) for name in item[1][1:]}
+
+
+def filter_text(text, keep, keep_comment=lambda line: True):
     result = []
     for line in text.splitlines():
-        content, separator, comment = line.partition("#")
-        fields = content.split()
-        if len(fields) < 2:
+        item = parts(line)
+        if item is None:
             if keep_comment(line):
                 result.append(line)
             continue
-        names = [name for name in fields[1:] if keep(fields[0].lower(), name.lower())]
+        address, fields, comment = item
+        names = [name for name in fields[1:] if keep(address, name.lower())]
         if names:
-            if len(names) == len(fields) - 1:
-                result.append(line)
-            else:
-                result.append(fields[0] + " " + " ".join(names) + (" #" + comment if separator else ""))
-    return "\n".join(result) + "\n"
+            result.append(line if len(names) == len(fields) - 1
+                          else fields[0] + " " + " ".join(names) + comment)
+    return "\n".join(result).strip("\n") + "\n" if result else ""
 
 
-previous_entries = entries(previous)
-custom_entries = entries(custom)
-custom_names = {name for address, name in custom_entries}
-previous_lines = set(previous.splitlines())
-local = filter_lines(
-    current,
-    lambda address, name: (address, name) not in previous_entries and name not in custom_names,
-    lambda line: bool(line.strip()) and line not in previous_lines and line != local_header,
-)
-local_names = {name for address, name in entries(local)}
-generated = filter_lines(
-    generated,
-    lambda address, name: name not in local_names and (name not in custom_names or (address, name) in custom_entries),
-    lambda line: True,
-)
-merged_path.write_text(local_header + "\n" + local + "\n" + generated)
-PY
+def blocklist_only(generated, custom=""):
+    """Remove the native myhosts preamble, then retain only blocking rules.
 
-# Preserve the current contents, including a symlink's target, before any changes.
-backup_dir=$(sudo mktemp -d "/etc/hosts.backup.$(date +%Y-%m-%d-%H-%M-%S).XXXXXX")
-sudo cp -pL /etc/hosts "$backup_dir/hosts"
-if [ -e /etc/hosts.adblock ]; then
-    sudo cp -pL /etc/hosts.adblock "$backup_dir/hosts.adblock"
-fi
-printf 'Hosts backup saved to %s/hosts\n' "$backup_dir"
+    The generator inserts myhosts after de-duplication, so subtract occurrences
+    rather than removing every matching rule (which could remove an upstream rule).
+    System localhost defaults are never treated as disposable blocklist entries.
+    """
+    remaining = Counter((item[0], name.lower()) for line in custom.splitlines()
+                        if (item := parts(line)) for name in item[1][1:])
+    comments = Counter(line for line in custom.splitlines() if parts(line) is None)
 
-# Stage both replacements on the same filesystem, then rename them into place.
-sudo cp "$work_dir/merged" "$backup_dir/hosts.adblock.new"
-sudo chmod 644 "$backup_dir/hosts.adblock.new"
-replace_link=true
-if [ -L /etc/hosts ] && [ "$(readlink /etc/hosts)" = /etc/hosts.adblock ]; then
-    replace_link=false
-else
-    sudo ln -s /etc/hosts.adblock "$backup_dir/hosts.new"
-fi
-if ! cmp -s "$work_dir/current" /etc/hosts; then
-    printf 'The hosts file changed during this update; leaving it unchanged. Please run hostsfile-update again.\n' >&2
-    exit 1
-fi
-sudo mv -f "$backup_dir/hosts.adblock.new" /etc/hosts.adblock
-if [ "$replace_link" = true ]; then
-    sudo mv -f "$backup_dir/hosts.new" /etc/hosts
-fi
-mv "$work_dir/generated" "$state_dir/generated-hosts"
-printf 'Permanent overrides: %s/myhosts\n' "$repo_dir"
-git checkout .
+    def keep(address, name):
+        key = (address, name)
+        if remaining[key]:
+            remaining[key] -= 1
+            return False
+        return address in ("0.0.0.0", "::") and name not in ("0.0.0.0", "::")
+
+    def keep_comment(line):
+        if comments[line]:
+            comments[line] -= 1
+            return False
+        return True
+
+    result = filter_text(generated, keep, keep_comment)
+    if any(remaining.values()):
+        raise HostsError("The generated file does not contain the expected myhosts entries; leaving /etc/hosts unchanged.")
+    if not entries(result):
+        raise HostsError("The generated blocklist is empty; leaving /etc/hosts unchanged.")
+    return result
+
+
+def command(args, cwd=None):
+    subprocess.run([str(arg) for arg in args], cwd=cwd, check=True)
+
+
+def refresh():
+    if not (REPO / ".git").exists():
+        REPO.parent.mkdir(parents=True, exist_ok=True)
+        command(["git", "clone", "--depth", "1", "https://github.com/StevenBlack/hosts.git", REPO])
+    command(["git", "checkout", "."], cwd=REPO)
+    command(["git", "pull", "--ff-only"], cwd=REPO)
+    custom_path = REPO / "myhosts"
+    if not custom_path.exists():
+        with custom_path.open("x") as custom_file:
+            custom_file.write("# Permanent custom hosts entries go here.\n# Let DDEV manage its entries in /etc/hosts.\n")
+    custom, expected = snapshot(custom_path)
+    python = REPO / ".venv/bin/python"
+    if not python.exists():
+        command([sys.executable, "-m", "venv", REPO / ".venv"])
+    command([python, "-m", "pip", "install", "--disable-pip-version-check", "-r", REPO / "requirements.txt"])
+    command([python, "updateHostsFile.py", "--auto", "--backup", "--extensions", "fakenews", "gambling", "--ip", "0.0.0.0"], cwd=REPO)
+    unchanged(custom_path, expected)
+    result = blocklist_only((REPO / "hosts").read_text(), custom.decode())
+    command(["git", "checkout", "."], cwd=REPO)
+    return result, custom.decode(), expected
+
+
+def load_state(current, data):
+    generation = next((line[len(MARKER):] for line in current.splitlines()
+                       if line.startswith(MARKER)), None)
+    if data is not None:
+        saved = json.loads(data)
+        if (not isinstance(saved, dict) or saved.get("version") != 1
+                or saved.get("mode") not in ("blocked", "clean")
+                or not all(isinstance(saved.get(key), str) for key in ("generation", "blocklist", "managed"))):
+            raise HostsError("Unrecognized hosts state; leaving /etc/hosts unchanged.")
+        if generation != saved["generation"]:
+            raise HostsError("The live hosts generation does not match the saved state. Recover state.after.json from its hosts backup before retrying; leaving /etc/hosts unchanged.")
+        return saved
+    if generation:
+        raise HostsError("The saved hosts state is missing. Recover state.after.json from its hosts backup before retrying; leaving /etc/hosts unchanged.")
+    legacy = STATE_DIR / "generated-hosts"
+    if legacy.exists():
+        # Older versions included localhost defaults in their generated snapshot.
+        # Keep those defaults live when migrating; only retire old blocking rules.
+        previous = filter_text(legacy.read_text(), lambda address, name: address in ("0.0.0.0", "::"))
+        return {"mode": "blocked" if "# Title: StevenBlack/hosts" in current else "clean",
+                "blocklist": "", "managed": previous}
+    if "# Title: StevenBlack/hosts" in current:
+        raise HostsError("Cannot identify old blocklist entries without the previous generated-hosts state; leaving /etc/hosts unchanged.")
+    return {"mode": None, "blocklist": "", "managed": ""}
+
+
+def compose(current, saved, custom, blocklist, mode, generation):
+    previous = entries(saved["managed"])
+    previous_lines = set(saved["managed"].splitlines())
+    custom_entries = entries(custom)
+    custom_names = {name for address, name in custom_entries}
+    custom_families = {(":" in address, name) for address, name in custom_entries}
+    local = filter_text(
+        current,
+        lambda address, name: ((address, name) not in previous
+                              and (":" in address, name) not in custom_families),
+        lambda line: (line not in previous_lines and line != LOCAL_HEADER
+                      and not line.startswith(MARKER)),
+    )
+    local_names = {name for address, name in entries(local)}
+    blocked = filter_text(blocklist, lambda address, name: name not in local_names | custom_names) if mode == "blocked" else ""
+    managed = custom.rstrip("\n") + "\n" + blocked
+    output = f"{MARKER}{generation}\n{LOCAL_HEADER}\n" + local + "\n" + managed
+    return output, {"version": 1, "generation": generation, "mode": mode,
+                    "blocklist": blocklist, "managed": managed}
+
+
+def activate(plan):
+    """Run as root only for backup and activation; generation stays unprivileged.
+
+    DDEV does not honor our command lock. Rechecking narrows the write race but
+    cannot eliminate it: do not run these commands during DDEV hostname changes.
+    """
+    hosts = Path(plan["hosts"])
+    state = Path(plan["state"])
+    custom = Path(plan["custom"])
+    for path, key in ((hosts, "expected_hosts"), (state, "expected_state"), (custom, "expected_custom")):
+        unchanged(path, plan[key])
+    backup = Path(tempfile.mkdtemp(prefix=f"hosts.backup.{datetime.now():%Y-%m-%d-%H-%M-%S}.", dir=hosts.parent))
+    print(f"Hosts backup saved to {backup / 'hosts'}", flush=True)
+    shutil.copy2(hosts, backup / "hosts")  # Dereference an old symlink for an independent backup.
+    if hashlib.sha256((backup / "hosts").read_bytes()).hexdigest() != plan["expected_hosts"]["sha256"]:
+        raise HostsError("The hosts file changed while being backed up; no replacement was made.")
+    if plan["expected_state"] is not None:
+        shutil.copy2(state, backup / "state.before.json")
+    shutil.copyfile(plan["new_state"], backup / "state.after.json")
+    (backup / "original.json").write_text(json.dumps(plan["expected_hosts"], indent=2) + "\n")
+    staged = backup / "hosts.new"
+    shutil.copyfile(plan["output"], staged)
+    staged.chmod(0o644)
+    # Stage on the same filesystem and replace the directory entry, not its target.
+    # An old /etc/hosts symlink becomes a regular file; its old target is untouched.
+    for path, key in ((hosts, "expected_hosts"), (state, "expected_state"), (custom, "expected_custom")):
+        unchanged(path, plan[key])
+    os.replace(staged, hosts)
+    try:
+        os.replace(plan["new_state"], state)
+    except OSError as error:
+        raise HostsError(f"Hosts were updated, but state could not be saved. Recover {backup / 'state.after.json'} to {state} before retrying.") from error
+
+
+def run(mode):
+    STATE_DIR.mkdir(parents=True, exist_ok=True, mode=0o700)
+    with (STATE_DIR / "lock").open("a") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError as error:
+            raise HostsError("Another hostsfile command is running; retry after it finishes.") from error
+        state_path = STATE_DIR / "state.json"
+        state_data, expected_state = snapshot(state_path, optional=True)
+        if mode == "update":
+            blocklist, custom, expected_custom = refresh()
+        else:
+            custom_data, expected_custom = snapshot(REPO / "myhosts", optional=True)
+            custom = custom_data.decode() if custom_data is not None else ""
+            blocklist = None
+        current_data, expected_hosts = snapshot(HOSTS)
+        if not current_data.strip():
+            raise HostsError("The live hosts file is empty; retry after any concurrent writer has finished.")
+        saved = load_state(current_data.decode(), state_data)
+        blocklist = saved["blocklist"] if blocklist is None else blocklist
+        enabled = mode == "block" or (mode == "update" and saved["mode"] != "clean")
+        if enabled and not entries(blocklist):
+            raise HostsError("No cached blocklist is available; run hostsfile-update first.")
+        selected = "blocked" if enabled else "clean"
+        output, new_state = compose(current_data.decode(), saved, custom, blocklist, selected, uuid.uuid4().hex)
+        with tempfile.TemporaryDirectory(prefix="update.", dir=STATE_DIR) as temporary:
+            work = Path(temporary)
+            (work / "hosts").write_text(output)
+            (work / "state.json").write_text(json.dumps(new_state) + "\n")
+            plan = {"hosts": str(HOSTS), "state": str(state_path), "custom": str(REPO / "myhosts"),
+                    "expected_hosts": expected_hosts, "expected_state": expected_state,
+                    "expected_custom": expected_custom, "output": str(work / "hosts"),
+                    "new_state": str(work / "state.json")}
+            (work / "plan.json").write_text(json.dumps(plan) + "\n")
+            command(["sudo", sys.executable, Path(__file__).absolute(), "--apply", work / "plan.json"])
+        print(f"Ad blocking {'enabled' if enabled else 'disabled'}; custom and DDEV entries preserved.")
+        print(f"Permanent overrides: {REPO / 'myhosts'}")
+
+
+def main():
+    os.umask(0o077)
+    if len(sys.argv) == 3 and sys.argv[1] == "--apply":
+        if os.geteuid() != 0:
+            raise HostsError("Activation requires sudo.")
+        activate(json.loads(Path(sys.argv[2]).read_text()))
+        return
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mode", choices=("update", "block", "clean"), default="update", help=argparse.SUPPRESS)
+    run(parser.parse_args().mode)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (HostsError, OSError, ValueError, subprocess.CalledProcessError) as error:
+        print(f"hostsfile: {error}", file=sys.stderr)
+        sys.exit(1)
