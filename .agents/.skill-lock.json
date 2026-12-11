@@ -1,908 +1,1142 @@
 {
-  "version": 3,
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
   "skills": {
-    "accessibility-checker": {
+    "browser-validator": {
+      "installedAt": "2026-11-10T01:31:09.972Z",
+      "skillFolderHash": "4d4568d9d3ea0afde701c108bf9877d8b7e6fc6e",
+      "skillPath": "skills/browser-validator/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/accessibility-checker/SKILL.md",
-      "skillFolderHash": "5d2d2497ca4de29971fd9b6549ece93d44a97f9e",
-      "installedAt": "2026-01-26T20:56:19.507Z",
-      "updatedAt": "2026-01-26T20:56:19.507Z"
-    },
-    "ai-seo": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/ai-seo/SKILL.md",
-      "skillFolderHash": "07cb46667e8af9f861d0543f9814328b0b474580",
-      "installedAt": "2026-05-22T19:54:22.923Z",
-      "updatedAt": "2026-05-22T19:54:22.923Z"
-    },
-    "algorithmic-art": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/algorithmic-art/SKILL.md",
-      "skillFolderHash": "22db2d12091c56340987a877047435ba84a1cdb2",
-      "installedAt": "2026-02-12T23:14:48.751Z",
-      "updatedAt": "2026-02-12T23:14:48.751Z"
-    },
-    "analytics": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/analytics/SKILL.md",
-      "skillFolderHash": "e37baa6c4a3131c4b3d81501fa29957c88ea36ff",
-      "installedAt": "2026-05-22T19:54:23.021Z",
-      "updatedAt": "2026-05-22T19:54:23.021Z"
-    },
-    "api-and-interface-design": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/api-and-interface-design/SKILL.md",
-      "skillFolderHash": "79410f2b6928b5ecb760e34e4c58c68de71f7fd8",
-      "installedAt": "2026-06-18T14:48:06.634Z",
-      "updatedAt": "2026-06-18T14:48:06.634Z"
-    },
-    "brainstorming": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/brainstorming/SKILL.md",
-      "skillFolderHash": "d28aa4ed67fe5a3f1336f0fcccb1e548c67dc864",
-      "installedAt": "2026-02-12T23:04:43.004Z",
-      "updatedAt": "2026-02-12T23:04:43.004Z"
-    },
-    "browser-testing-with-devtools": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/browser-testing-with-devtools/SKILL.md",
-      "skillFolderHash": "fa80af3450335a24ca6f83cc955939980cae5801",
-      "installedAt": "2026-06-18T14:48:06.743Z",
-      "updatedAt": "2026-06-18T14:48:06.743Z"
-    },
-    "ci-cd-and-automation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/ci-cd-and-automation/SKILL.md",
-      "skillFolderHash": "34db321777a17e268ac425f0f7f2501dda55c955",
-      "installedAt": "2026-06-18T14:48:06.850Z",
-      "updatedAt": "2026-06-18T14:48:06.850Z"
-    },
-    "code-review-and-quality": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/code-review-and-quality/SKILL.md",
-      "skillFolderHash": "e1edec4a273dbc65b6f3d2d6e56858783047b705",
-      "installedAt": "2026-06-18T14:48:06.960Z",
-      "updatedAt": "2026-06-18T14:48:06.960Z"
-    },
-    "code-simplification": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/code-simplification/SKILL.md",
-      "skillFolderHash": "15b6e21924188ee46402a8c91963162fd9056c7d",
-      "installedAt": "2026-06-18T14:48:07.058Z",
-      "updatedAt": "2026-06-18T14:48:07.058Z"
+      "updatedAt": "2026-11-10T01:31:09.972Z"
     },
     "code-standards-checker": {
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.975Z",
+      "skillFolderHash": "512b42ca597f5b88bb75999773a9a764c9e7b445",
+      "skillPath": "skills/code-standards-checker/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/code-standards-checker/SKILL.md",
-      "skillFolderHash": "0f4e81ae1ad99b7f2940517e7564f837284b3c33",
-      "installedAt": "2026-01-26T20:56:19.607Z",
-      "updatedAt": "2026-01-26T20:56:19.607Z"
+      "updatedAt": "2026-12-10T16:09:43.169Z"
     },
     "commit-message-generator": {
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.975Z",
+      "skillFolderHash": "cbf6f96ae44cd702a8ee9db470fc346dedcbf7ff",
+      "skillPath": "skills/commit-message-generator/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/commit-message-generator/SKILL.md",
-      "skillFolderHash": "cf6b89c3f67e2f493b8a9d73e2941d3efd22f39f",
-      "installedAt": "2026-01-26T20:56:19.701Z",
-      "updatedAt": "2026-01-26T20:56:19.701Z"
+      "updatedAt": "2026-12-10T16:09:43.197Z"
     },
-    "competitor-profiling": {
-      "source": "coreyhaines31/marketingskills",
+    "composer-patch-generator": {
+      "installedAt": "2026-11-10T01:31:09.975Z",
+      "skillFolderHash": "139465c6dbfcaf317ad0a4625d095e122a1971ba",
+      "skillPath": "skills/composer-patch-generator/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/competitor-profiling/SKILL.md",
-      "skillFolderHash": "e1f363224ac4e36685e8f16c6fb40867fe3595b4",
-      "installedAt": "2026-05-22T19:54:23.117Z",
-      "updatedAt": "2026-05-22T19:54:23.117Z"
-    },
-    "competitors": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/competitors/SKILL.md",
-      "skillFolderHash": "28b1ff203ffa89d63364fefc16117a1da8a2b78b",
-      "installedAt": "2026-05-22T19:54:23.214Z",
-      "updatedAt": "2026-05-22T19:54:23.214Z"
-    },
-    "content-strategy": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/content-strategy/SKILL.md",
-      "skillFolderHash": "8a2387b41d046b1b5a72a346103120b3c28e8bf5",
-      "installedAt": "2026-05-22T19:54:23.315Z",
-      "updatedAt": "2026-05-22T19:54:23.315Z"
-    },
-    "context-engineering": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/context-engineering/SKILL.md",
-      "skillFolderHash": "453c3e8d973ddb10402b7c4e6b0d7fce295a43a8",
-      "installedAt": "2026-06-18T14:48:07.158Z",
-      "updatedAt": "2026-06-18T14:48:07.158Z"
-    },
-    "copy-editing": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/copy-editing/SKILL.md",
-      "skillFolderHash": "4d29a5bcbbf92f159f713c17db9d3d0bf6217b48",
-      "installedAt": "2026-05-22T19:54:23.414Z",
-      "updatedAt": "2026-05-22T19:54:23.414Z"
-    },
-    "copywriting": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/copywriting/SKILL.md",
-      "skillFolderHash": "dec39a2d87a7cc4c7e50e4efee937a9df7d81a05",
-      "installedAt": "2026-05-22T19:54:23.509Z",
-      "updatedAt": "2026-05-22T19:54:23.509Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.975Z"
     },
     "coverage-analyzer": {
+      "installedAt": "2026-11-10T01:31:09.976Z",
+      "skillFolderHash": "952273729286bfaaa28814f4a4f17f33500343dd",
+      "skillPath": "skills/coverage-analyzer/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/coverage-analyzer/SKILL.md",
-      "skillFolderHash": "952273729286bfaaa28814f4a4f17f33500343dd",
-      "installedAt": "2026-01-26T20:56:19.840Z",
       "updatedAt": "2026-01-26T20:56:19.840Z"
     },
-    "daily-meeting-update": {
-      "source": "softaworks/agent-toolkit",
+    "ddev-docker-cleanup": {
+      "installedAt": "2026-11-10T01:31:09.976Z",
+      "skillFolderHash": "72c1cdb01bd02f9c498de405c5b32c2855d45e12",
+      "skillPath": "skills/ddev-docker-cleanup/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/daily-meeting-update/SKILL.md",
-      "skillFolderHash": "3760aa83431c441e02b0126bb013e2bfaa6b5441",
-      "installedAt": "2026-02-12T23:10:05.471Z",
-      "updatedAt": "2026-02-12T23:10:05.471Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.976Z"
     },
-    "ddev-expert": {
-      "source": "madsnorgaard/agent-resources",
+    "ddev-workflow": {
+      "installedAt": "2026-11-10T01:31:09.976Z",
+      "skillFolderHash": "aab013884b695ba87045273163523457c20cf97d",
+      "skillPath": "skills/ddev-workflow/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
-      "skillPath": ".claude/skills/ddev-expert/SKILL.md",
-      "skillFolderHash": "7892c7b7c01cbbc582c9efe04120c8c3d1588b79",
-      "installedAt": "2026-01-26T20:50:33.228Z",
-      "updatedAt": "2026-01-26T20:50:33.228Z"
-    },
-    "debugging-and-error-recovery": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/debugging-and-error-recovery/SKILL.md",
-      "skillFolderHash": "d7f832d654e1a16755dcece28bf53a112dbcf0ce",
-      "installedAt": "2026-06-18T14:48:07.259Z",
-      "updatedAt": "2026-06-18T14:48:07.259Z"
-    },
-    "defuddle": {
-      "source": "kepano/obsidian-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
-      "skillPath": "skills/defuddle/SKILL.md",
-      "skillFolderHash": "db0b775af7e7d603f59fa2b67bdef615baf1a48f",
-      "installedAt": "2026-05-22T20:12:16.498Z",
-      "updatedAt": "2026-05-22T20:12:16.498Z"
-    },
-    "deprecation-and-migration": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/deprecation-and-migration/SKILL.md",
-      "skillFolderHash": "d80eaf65b255911ece940e91f9aa6008240fd2bb",
-      "installedAt": "2026-06-18T14:48:07.359Z",
-      "updatedAt": "2026-06-18T14:48:07.359Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.976Z"
     },
     "design-analyzer": {
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.976Z",
+      "skillFolderHash": "33408de8de9ed550358c91f929f4a32b080aebfb",
+      "skillPath": "skills/design-analyzer/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/design-analyzer/SKILL.md",
-      "skillFolderHash": "08715d53f9432070e9a34ba810b7bad11a50c089",
-      "installedAt": "2026-01-26T20:56:19.938Z",
-      "updatedAt": "2026-01-26T20:56:19.938Z"
+      "updatedAt": "2026-12-10T16:09:43.224Z"
     },
-    "documentation-and-adrs": {
-      "source": "addyosmani/agent-skills",
+    "design-to-drupal-paragraph": {
+      "installedAt": "2026-11-10T01:31:09.977Z",
+      "skillFolderHash": "84bf98f78269837d67b77db79e17ffb8176525ea",
+      "skillPath": "skills/design-to-drupal-paragraph/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/documentation-and-adrs/SKILL.md",
-      "skillFolderHash": "df79e5ccc01e5169e61ec0c98196d171617b4458",
-      "installedAt": "2026-06-18T14:48:07.458Z",
-      "updatedAt": "2026-06-18T14:48:07.458Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.977Z"
+    },
+    "design-to-wp-block": {
+      "installedAt": "2026-11-10T01:31:09.977Z",
+      "skillFolderHash": "0a57b0907cbf2b86b2f94566ab99a94b7cafd193",
+      "skillPath": "skills/design-to-wp-block/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.977Z"
     },
     "documentation-generator": {
+      "installedAt": "2026-11-10T01:31:09.977Z",
+      "skillFolderHash": "c527ea77aae6f494ea193811fa1d0e6099a84186",
+      "skillPath": "skills/documentation-generator/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/documentation-generator/SKILL.md",
-      "skillFolderHash": "c527ea77aae6f494ea193811fa1d0e6099a84186",
-      "installedAt": "2026-01-26T20:56:20.029Z",
       "updatedAt": "2026-01-26T20:56:20.029Z"
     },
-    "doubt-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/doubt-driven-development/SKILL.md",
-      "skillFolderHash": "65fe0595fb161817e8073be1671a65eb4341fa55",
-      "installedAt": "2026-06-18T14:48:07.559Z",
-      "updatedAt": "2026-06-18T14:48:07.559Z"
-    },
-    "drupal-at-your-fingertips": {
-      "source": "grasmash/drupal-claude-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
-      "skillPath": ".claude/skills/drupal-at-your-fingertips/SKILL.md",
-      "skillFolderHash": "b43fce384bb8b3f14030bc94977351bbb24c827e",
-      "installedAt": "2026-01-26T20:45:59.922Z",
-      "updatedAt": "2026-01-26T20:45:59.922Z"
-    },
-    "drupal-backend": {
-      "source": "Omedia/drupal-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Omedia/drupal-skill.git",
-      "skillPath": "drupal-backend/SKILL.md",
-      "skillFolderHash": "5c50aa3a59c56628d887600d2cf29533c90a1970",
-      "installedAt": "2026-01-26T20:49:19.479Z",
-      "updatedAt": "2026-01-26T20:49:19.479Z"
-    },
-    "drupal-cache-contexts": {
-      "source": "sparkfabrik/sf-awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
-      "skillPath": "skills/drupal/cache/drupal-cache-contexts/SKILL.md",
-      "skillFolderHash": "d5b838c773acfcee33d3bb05e227347acaf959ef",
-      "installedAt": "2026-01-26T20:52:30.392Z",
-      "updatedAt": "2026-01-26T20:52:30.392Z"
-    },
-    "drupal-cache-debugging": {
-      "source": "sparkfabrik/sf-awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
-      "skillPath": "skills/drupal/cache/drupal-cache-debugging/SKILL.md",
-      "skillFolderHash": "b75edea394a2735d46811fd9d235c30b10a589a0",
-      "installedAt": "2026-01-26T20:52:30.492Z",
-      "updatedAt": "2026-01-26T20:52:30.492Z"
-    },
-    "drupal-cache-maxage": {
-      "source": "sparkfabrik/sf-awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
-      "skillPath": "skills/drupal/cache/drupal-cache-maxage/SKILL.md",
-      "skillFolderHash": "33a5fd4af098eedffef4da7cd4dcc341c03199cc",
-      "installedAt": "2026-01-26T20:52:30.585Z",
-      "updatedAt": "2026-01-26T20:52:30.585Z"
-    },
-    "drupal-cache-tags": {
-      "source": "sparkfabrik/sf-awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
-      "skillPath": "skills/drupal/cache/drupal-cache-tags/SKILL.md",
-      "skillFolderHash": "2147ac1c66439a3218e72c7dac8e4bdea72da9cd",
-      "installedAt": "2026-01-26T20:52:30.678Z",
-      "updatedAt": "2026-01-26T20:52:30.678Z"
-    },
-    "drupal-coding-standards": {
-      "source": "ronaldtebrake/drupal-coding-standards-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ronaldtebrake/drupal-coding-standards-skill.git",
-      "skillPath": ".claude/skills/drupal-coding-standards/SKILL.md",
-      "skillFolderHash": "9d1850bc415fe6a5f0a1278f48ed41adfc217153",
-      "installedAt": "2026-02-12T23:17:09.458Z",
-      "updatedAt": "2026-02-12T23:17:09.458Z"
-    },
-    "drupal-config-mgmt": {
-      "source": "grasmash/drupal-claude-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
-      "skillPath": ".claude/skills/drupal-config-mgmt/SKILL.md",
-      "skillFolderHash": "9e6c2b5989026b7e5023c718ce1ea7007349d9be",
-      "installedAt": "2026-01-26T20:46:00.021Z",
-      "updatedAt": "2026-01-26T20:46:00.021Z"
-    },
-    "drupal-contrib-mgmt": {
-      "source": "grasmash/drupal-claude-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
-      "skillPath": ".claude/skills/drupal-contrib-mgmt/SKILL.md",
-      "skillFolderHash": "c722ebfd6323e839e10bb91d9af9f463f7149c34",
-      "installedAt": "2026-01-26T20:46:00.122Z",
-      "updatedAt": "2026-01-26T20:46:00.122Z"
-    },
-    "drupal-contribute-fix": {
-      "source": "scottfalconer/drupal-contribute-fix",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/scottfalconer/drupal-contribute-fix.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "820a2efb62f99688a3a0775407d1d2d028e072c9",
-      "installedAt": "2026-01-28T03:18:34.184Z",
-      "updatedAt": "2026-03-16T14:03:44.926Z"
-    },
-    "drupal-ddev": {
-      "source": "grasmash/drupal-claude-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
-      "skillPath": ".claude/skills/drupal-ddev/SKILL.md",
-      "skillFolderHash": "ea12dd506e68759743969d9b57b520180b08b486",
-      "installedAt": "2026-01-26T20:46:00.222Z",
-      "updatedAt": "2026-01-26T20:46:00.222Z"
-    },
-    "drupal-development": {
-      "source": "Mindrally/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Mindrally/skills.git",
-      "skillPath": "drupal-development/SKILL.md",
-      "skillFolderHash": "6de06b6accbe7dc0f5da57c8141f7e746db2a140",
-      "installedAt": "2026-01-26T21:02:48.779Z",
-      "updatedAt": "2026-02-12T22:50:38.224Z"
-    },
-    "drupal-dynamic-cache": {
-      "source": "sparkfabrik/sf-awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
-      "skillPath": "skills/drupal/cache/drupal-dynamic-cache/SKILL.md",
-      "skillFolderHash": "c3423cf4e602cef396a7e7fbfb413976a2c6984e",
-      "installedAt": "2026-01-26T20:52:30.776Z",
-      "updatedAt": "2026-01-26T20:52:30.776Z"
-    },
-    "drupal-expert": {
-      "source": "madsnorgaard/agent-resources",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
-      "skillPath": ".claude/skills/drupal-expert/SKILL.md",
-      "skillFolderHash": "c52c46a8d362dd0fe2750ec668dbe8097862cf87",
-      "installedAt": "2026-01-26T20:50:33.326Z",
-      "updatedAt": "2026-01-26T20:50:33.326Z"
-    },
-    "drupal-frontend": {
-      "source": "Omedia/drupal-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Omedia/drupal-skill.git",
-      "skillPath": "drupal-frontend/SKILL.md",
-      "skillFolderHash": "f2b1a05bde38236abdaf48ba2fb06b58b66ccc28",
-      "installedAt": "2026-01-26T20:49:19.576Z",
-      "updatedAt": "2026-01-26T20:49:19.576Z"
-    },
-    "drupal-intent-testing": {
-      "source": "scottfalconer/drupal-intent-testing",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/scottfalconer/drupal-intent-testing.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "f5f3cb1662689f17fd0d9b855b7653b9b95401d6",
-      "installedAt": "2026-02-03T12:50:46.245Z",
-      "updatedAt": "2026-02-03T12:50:46.245Z"
-    },
-    "drupal-issue-queue": {
-      "source": "scottfalconer/drupal-issue-queue",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/scottfalconer/drupal-issue-queue.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "7be7938d85ca71a1581d913d19cba0aa67c7f2c0",
-      "installedAt": "2026-02-03T12:51:10.727Z",
-      "updatedAt": "2026-02-06T04:57:10.857Z"
-    },
-    "drupal-lazy-builders": {
-      "source": "sparkfabrik/sf-awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
-      "skillPath": "skills/drupal/cache/drupal-lazy-builders/SKILL.md",
-      "skillFolderHash": "86f8a4eacd402134c32ee74f4226faaf12f2d1af",
-      "installedAt": "2026-01-26T20:52:30.868Z",
-      "updatedAt": "2026-01-26T20:52:30.868Z"
-    },
-    "drupal-migration": {
-      "source": "madsnorgaard/agent-resources",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
-      "skillPath": ".claude/skills/drupal-migration/SKILL.md",
-      "skillFolderHash": "122bb8d1aafbc352550ccd0994bc04912992238b",
-      "installedAt": "2026-01-26T20:50:33.422Z",
-      "updatedAt": "2026-01-26T20:50:33.422Z"
-    },
-    "drupal-security": {
-      "source": "madsnorgaard/agent-resources",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
-      "skillPath": ".claude/skills/drupal-security/SKILL.md",
-      "skillFolderHash": "b1c3a2f5e676ebffdb7b1f19440fddf029a0c878",
-      "installedAt": "2026-01-26T20:50:33.518Z",
-      "updatedAt": "2026-01-26T20:50:33.518Z"
-    },
-    "drupal-tooling": {
-      "source": "Omedia/drupal-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Omedia/drupal-skill.git",
-      "skillPath": "drupal-tooling/SKILL.md",
-      "skillFolderHash": "cdd0c972f637e50b5bff96cbb5b3c65b1314a21d",
-      "installedAt": "2026-01-26T20:49:19.696Z",
-      "updatedAt": "2026-01-26T20:49:19.696Z"
-    },
-    "drupalorg-contribution-helper": {
+    "drupal-cleanup": {
+      "installedAt": "2026-11-10T01:31:09.977Z",
+      "skillFolderHash": "80f09556cf7a107ec26cafd45306c6973ff48a28",
+      "skillPath": "skills/drupal-cleanup/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/drupalorg-contribution-helper/SKILL.md",
+      "updatedAt": "2026-11-10T01:31:09.977Z"
+    },
+    "drupal-contribute": {
+      "installedAt": "2026-11-10T01:31:09.978Z",
+      "skillFolderHash": "119af734e6fa6312392c75e04829b0b3e82a64b5",
+      "skillPath": "skills/drupal-contribute/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.978Z"
+    },
+    "drupal-issue": {
+      "installedAt": "2026-11-10T01:31:09.978Z",
+      "skillFolderHash": "91796ab8b15208c77e38eb55eebe238792320fb1",
+      "skillPath": "skills/drupal-issue/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.978Z"
+    },
+    "drupal-mr": {
+      "installedAt": "2026-11-10T01:31:09.978Z",
+      "skillFolderHash": "5ec25034c4dfaab2d91b775db1406e6664fb1d15",
+      "skillPath": "skills/drupal-mr/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.978Z"
+    },
+    "drupal-rector-update": {
+      "installedAt": "2026-11-10T01:31:09.979Z",
+      "skillFolderHash": "7e09c4994b160bf1daccb99a0e03a4a78e18bf5a",
+      "skillPath": "skills/drupal-rector-update/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.979Z"
+    },
+    "drupal-sdc-twig": {
+      "installedAt": "2026-11-10T01:31:09.979Z",
+      "skillFolderHash": "74702145fac780490765fc9b9c9c5540fa0beb0f",
+      "skillPath": "skills/drupal-sdc-twig/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.979Z"
+    },
+    "drupalorg-contribution-helper": {
+      "installedAt": "2026-11-10T01:31:09.979Z",
       "skillFolderHash": "b34c4bcc6aa0b016ecd711ace2a80365800c107a",
-      "installedAt": "2026-01-26T20:56:20.120Z",
+      "skillPath": "skills/drupalorg-contribution-helper/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
       "updatedAt": "2026-01-26T20:56:20.120Z"
     },
     "drupalorg-issue-helper": {
+      "installedAt": "2026-11-10T01:31:09.979Z",
+      "skillFolderHash": "eb44a01b4b20b211abc3a268765547da70efdfc8",
+      "skillPath": "skills/drupalorg-issue-helper/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/drupalorg-issue-helper/SKILL.md",
-      "skillFolderHash": "eb44a01b4b20b211abc3a268765547da70efdfc8",
-      "installedAt": "2026-01-26T20:56:20.212Z",
       "updatedAt": "2026-01-26T20:56:20.212Z"
     },
-    "executing-plans": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/executing-plans/SKILL.md",
-      "skillFolderHash": "75248b138170840e3e82680cfde7ca615414a548",
-      "installedAt": "2026-02-12T23:04:43.098Z",
-      "updatedAt": "2026-02-12T23:04:43.098Z"
-    },
-    "figma-integration": {
-      "source": "Mindrally/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Mindrally/skills.git",
-      "skillPath": "figma-integration/SKILL.md",
-      "skillFolderHash": "0b294b7b60a91aa7132eb0f64afd3c7a528f7fa2",
-      "installedAt": "2026-01-26T21:02:48.884Z",
-      "updatedAt": "2026-02-12T22:50:38.371Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "c2f31172b6f256272305a5e6e7228b258446899f",
-      "installedAt": "2026-01-26T23:06:01.293Z",
-      "updatedAt": "2026-01-26T23:16:50.431Z"
-    },
-    "finishing-a-development-branch": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/finishing-a-development-branch/SKILL.md",
-      "skillFolderHash": "7656b8ebe0c9659ea548ba2981b078b333d1846e",
-      "installedAt": "2026-02-12T23:04:43.190Z",
-      "updatedAt": "2026-02-12T23:04:43.190Z"
-    },
-    "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/frontend-design/SKILL.md",
-      "skillFolderHash": "928950704df8a8b885c03de5da626331e6f29cf8",
-      "installedAt": "2026-02-12T23:14:48.973Z",
-      "updatedAt": "2026-02-12T23:14:48.973Z"
-    },
-    "frontend-ui-engineering": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/frontend-ui-engineering/SKILL.md",
-      "skillFolderHash": "7c86ee1c42a9bbe3ef80c774a4bd5a49668513fb",
-      "installedAt": "2026-06-18T14:48:07.657Z",
-      "updatedAt": "2026-06-18T14:48:07.657Z"
-    },
-    "git-workflow-and-versioning": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/git-workflow-and-versioning/SKILL.md",
-      "skillFolderHash": "c705111c81c8da2e62d836f9e22d8a7d39a2c9de",
-      "installedAt": "2026-06-18T14:48:07.757Z",
-      "updatedAt": "2026-06-18T14:48:07.757Z"
-    },
-    "html": {
-      "source": "Mindrally/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Mindrally/skills.git",
-      "skillPath": "html/SKILL.md",
-      "skillFolderHash": "20bbc5de4e2fe0ffb30616f0c49baec6e31b557d",
-      "installedAt": "2026-01-26T21:02:49.078Z",
-      "updatedAt": "2026-02-12T22:50:38.462Z"
-    },
-    "htmx": {
-      "source": "Mindrally/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Mindrally/skills.git",
-      "skillPath": "htmx/SKILL.md",
-      "skillFolderHash": "c2e40b71da494a1b59e4bcaa30a3d599e651423b",
-      "installedAt": "2026-01-26T21:02:48.980Z",
-      "updatedAt": "2026-02-12T22:50:38.552Z"
-    },
-    "http-cache-tools": {
-      "source": "sparkfabrik/sf-awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
-      "skillPath": "skills/drupal/cache/http-cache-tools/SKILL.md",
-      "skillFolderHash": "6d5c43f57128cbfe073fa7696792ad70dc10e1be",
-      "installedAt": "2026-01-26T20:52:30.964Z",
-      "updatedAt": "2026-01-26T20:52:30.964Z"
-    },
-    "humanizer": {
-      "source": "softaworks/agent-toolkit",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/humanizer/SKILL.md",
-      "skillFolderHash": "004c1998fffe4d5cd4535123d65cf9fb1a107b64",
-      "installedAt": "2026-02-12T23:10:06.285Z",
-      "updatedAt": "2026-02-12T23:10:06.285Z"
-    },
-    "idea-refine": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/idea-refine/SKILL.md",
-      "skillFolderHash": "b03c3dd70f49a564888b33a363d04e07edda8f4c",
-      "installedAt": "2026-06-18T14:48:07.854Z",
-      "updatedAt": "2026-06-18T14:48:07.854Z"
-    },
-    "image": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/image/SKILL.md",
-      "skillFolderHash": "03c0c80ec888685403cd5f9b17e90f6ae6ed9d25",
-      "installedAt": "2026-05-22T19:54:23.608Z",
-      "updatedAt": "2026-05-22T19:54:23.608Z"
-    },
-    "incremental-implementation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/incremental-implementation/SKILL.md",
-      "skillFolderHash": "98e1743a15d0ff04ce8a0a92d005aa165fe06810",
-      "installedAt": "2026-06-18T14:48:07.955Z",
-      "updatedAt": "2026-06-18T14:48:07.955Z"
-    },
-    "interview-me": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/interview-me/SKILL.md",
-      "skillFolderHash": "0797d64561cca6ad975d9e5d1f1497cba83a517b",
-      "installedAt": "2026-06-18T14:48:08.055Z",
-      "updatedAt": "2026-06-18T14:48:08.055Z"
-    },
-    "ivangrynenko-cursorrules-drupal": {
-      "source": "grasmash/drupal-claude-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
-      "skillPath": ".claude/skills/ivangrynenko-cursorrules-drupal/SKILL.md",
-      "skillFolderHash": "8261d5fdd04d3e24243d29c4a62d644edd43ec36",
-      "installedAt": "2026-01-26T20:46:00.367Z",
-      "updatedAt": "2026-01-26T20:46:00.367Z"
-    },
-    "jira": {
-      "source": "softaworks/agent-toolkit",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/jira/SKILL.md",
-      "skillFolderHash": "c727e041f8c55d018d6dd97a871b8ff2572dafe5",
-      "installedAt": "2026-02-12T23:10:05.573Z",
-      "updatedAt": "2026-02-12T23:10:05.573Z"
-    },
-    "last30days": {
-      "source": "mvanhorn/last30days-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mvanhorn/last30days-skill.git",
-      "skillPath": "skills/last30days/SKILL.md",
-      "skillFolderHash": "63ee58e42ad33abd1e5b114f8f28f367681cb8ff",
-      "installedAt": "2026-06-15T23:39:54.241Z",
-      "updatedAt": "2026-06-15T23:39:54.241Z"
-    },
-    "lesson-learned": {
-      "source": "softaworks/agent-toolkit",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/lesson-learned/SKILL.md",
-      "skillFolderHash": "6ab6847ffef7f50b70aa1d637c75a167387b6c7f",
-      "installedAt": "2026-02-12T23:10:06.186Z",
-      "updatedAt": "2026-02-12T23:10:06.186Z"
-    },
-    "mermaid-diagrams": {
-      "source": "softaworks/agent-toolkit",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/mermaid-diagrams/SKILL.md",
-      "skillFolderHash": "1b7a962715838d762fe4b34701d797d1d57496cd",
-      "installedAt": "2026-02-12T23:10:05.782Z",
-      "updatedAt": "2026-02-12T23:10:05.782Z"
-    },
-    "observability-and-instrumentation": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/observability-and-instrumentation/SKILL.md",
-      "skillFolderHash": "d8045c8cc4a5b30e5a4670100ade6da9bb0760fc",
-      "installedAt": "2026-06-18T14:48:08.156Z",
-      "updatedAt": "2026-06-18T14:48:08.156Z"
-    },
-    "obsidian-cli": {
-      "source": "kepano/obsidian-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
-      "skillPath": "skills/obsidian-cli/SKILL.md",
-      "skillFolderHash": "96254a554e480359de7b685571876f2e7f9ba57d",
-      "installedAt": "2026-05-22T20:12:16.597Z",
-      "updatedAt": "2026-05-22T20:12:16.597Z"
-    },
-    "obsidian-markdown": {
-      "source": "kepano/obsidian-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
-      "skillPath": "skills/obsidian-markdown/SKILL.md",
-      "skillFolderHash": "5caf5d9e7de204f3904216857545f2aa36bcfcac",
-      "installedAt": "2026-05-22T20:12:16.690Z",
-      "updatedAt": "2026-05-22T20:12:16.690Z"
-    },
-    "pdf": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/pdf/SKILL.md",
-      "skillFolderHash": "6369f4649de69bd6857c9bc3b058a77206009238",
-      "installedAt": "2026-02-12T23:11:53.735Z",
-      "updatedAt": "2026-02-12T23:11:53.735Z"
-    },
-    "performance-analyzer": {
+    "pr-create": {
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.980Z",
+      "skillFolderHash": "2758302224eb23663ed2039055e14ee498b04f0f",
+      "skillPath": "skills/pr-create/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/performance-analyzer/SKILL.md",
-      "skillFolderHash": "22270154bea7c94be0570236f102a8dd8950975e",
-      "installedAt": "2026-01-26T20:56:20.328Z",
-      "updatedAt": "2026-01-26T20:56:20.328Z"
+      "updatedAt": "2026-12-10T16:07:52.181Z"
     },
-    "performance-optimization": {
-      "source": "addyosmani/agent-skills",
+    "pr-quality-report": {
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.980Z",
+      "skillFolderHash": "39c1265ab937634fb713961fa1f45ab01029b34e",
+      "skillPath": "skills/pr-quality-report/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/performance-optimization/SKILL.md",
-      "skillFolderHash": "f904d17bd259a81493209cfc3f3c00cafd321b3a",
-      "installedAt": "2026-06-18T14:48:08.253Z",
-      "updatedAt": "2026-06-18T14:48:08.253Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-12-10T16:07:52.214Z"
     },
-    "planning-and-task-breakdown": {
-      "source": "addyosmani/agent-skills",
+    "pr-release": {
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.980Z",
+      "skillFolderHash": "506a7ea11b46a97a86318ffc4b079e297a6001ac",
+      "skillPath": "skills/pr-release/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
-      "skillFolderHash": "7122f9fa302c8e879fe7bd4e8ca401ffb7b2aec7",
-      "installedAt": "2026-06-18T14:48:08.350Z",
-      "updatedAt": "2026-06-18T14:48:08.350Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-12-10T16:07:52.249Z"
     },
-    "playwright-cli": {
-      "source": "microsoft/playwright-cli",
+    "pr-review": {
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.980Z",
+      "skillFolderHash": "b4e573f35ce407cd576057ef9e247ef086260248",
+      "skillPath": "skills/pr-review/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/microsoft/playwright-cli.git",
-      "skillPath": "skills/playwright-cli/SKILL.md",
-      "skillFolderHash": "a078ad3cf6f97ab53bf1462d85e3a7d85c3b3140",
-      "installedAt": "2026-02-05T20:48:11.900Z",
-      "updatedAt": "2026-02-05T20:48:11.900Z"
-    },
-    "professional-communication": {
-      "source": "softaworks/agent-toolkit",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/professional-communication/SKILL.md",
-      "skillFolderHash": "a131460b559752fae7756380394d7e21f7c0db6a",
-      "installedAt": "2026-02-12T23:10:05.885Z",
-      "updatedAt": "2026-02-12T23:10:05.885Z"
-    },
-    "receiving-code-review": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/receiving-code-review/SKILL.md",
-      "skillFolderHash": "7750c56fddb8b2f1cbdb1550a6e3e40d2eeac5f1",
-      "installedAt": "2026-02-12T23:04:43.293Z",
-      "updatedAt": "2026-02-12T23:04:43.293Z"
-    },
-    "requesting-code-review": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/requesting-code-review/SKILL.md",
-      "skillFolderHash": "dbe9c65c5af4fa294ec9d60c1732d806e664530c",
-      "installedAt": "2026-02-12T23:04:43.384Z",
-      "updatedAt": "2026-02-12T23:04:43.384Z"
-    },
-    "requirements-clarity": {
-      "source": "softaworks/agent-toolkit",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/requirements-clarity/SKILL.md",
-      "skillFolderHash": "88157583b20b296c8eaa3808af3dd3d669d73ce0",
-      "installedAt": "2026-02-12T23:10:05.982Z",
-      "updatedAt": "2026-02-12T23:10:05.982Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-12-10T16:07:52.280Z"
     },
     "responsive-styling": {
-      "source": "kanopi/cms-cultivator",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "commit": "ff328fcc77af838f5239c7a79f72c75919824b0f",
+      "installedAt": "2026-11-10T01:31:09.981Z",
+      "skillFolderHash": "51301dd9d0657f1481c5d99a0089cbdf895a8662",
       "skillPath": "skills/responsive-styling/SKILL.md",
-      "skillFolderHash": "2982d16124cf09425f5a1518ef40355ed08400b5",
-      "installedAt": "2026-01-26T20:56:20.420Z",
-      "updatedAt": "2026-01-26T20:56:20.420Z"
-    },
-    "sass-best-practices": {
-      "source": "Mindrally/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Mindrally/skills.git",
-      "skillPath": "sass-best-practices/SKILL.md",
-      "skillFolderHash": "8945a0227cc10d9d59a95518de767bc5738d7403",
-      "installedAt": "2026-01-26T21:02:49.211Z",
-      "updatedAt": "2026-02-12T22:50:38.669Z"
-    },
-    "security-and-hardening": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/security-and-hardening/SKILL.md",
-      "skillFolderHash": "c6caf05316657beae16751647f93c7a384020001",
-      "installedAt": "2026-06-18T14:48:08.448Z",
-      "updatedAt": "2026-06-18T14:48:08.448Z"
-    },
-    "security-scanner": {
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/security-scanner/SKILL.md",
-      "skillFolderHash": "f773d5fbe644817528bea26cc126325fca063de7",
-      "installedAt": "2026-01-26T20:56:20.520Z",
-      "updatedAt": "2026-01-26T20:56:20.520Z"
-    },
-    "seo-audit": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/seo-audit/SKILL.md",
-      "skillFolderHash": "0f1f5e31ce921513828ac8f440f358df6fa0751a",
-      "installedAt": "2026-05-22T19:54:23.709Z",
-      "updatedAt": "2026-05-22T19:54:23.709Z"
-    },
-    "shipping-and-launch": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/shipping-and-launch/SKILL.md",
-      "skillFolderHash": "5fdf87bd28e41a9ed3cf82be0e86e249e6a117e0",
-      "installedAt": "2026-06-18T14:48:08.546Z",
-      "updatedAt": "2026-06-18T14:48:08.546Z"
-    },
-    "site-architecture": {
-      "source": "coreyhaines31/marketingskills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
-      "skillPath": "skills/site-architecture/SKILL.md",
-      "skillFolderHash": "35e29642aec1bc03c33f560a315d325e0e61ec7e",
-      "installedAt": "2026-05-22T19:54:23.804Z",
-      "updatedAt": "2026-05-22T19:54:23.804Z"
-    },
-    "source-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/source-driven-development/SKILL.md",
-      "skillFolderHash": "f935ca8f7220760d619a02b55948ad534f4078b5",
-      "installedAt": "2026-06-18T14:48:08.643Z",
-      "updatedAt": "2026-06-18T14:48:08.643Z"
-    },
-    "spec-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/spec-driven-development/SKILL.md",
-      "skillFolderHash": "a73f385d99fb07ec0a8f1d8bbd17ec478d11f46b",
-      "installedAt": "2026-06-18T14:48:08.742Z",
-      "updatedAt": "2026-06-18T14:48:08.742Z"
-    },
-    "systematic-debugging": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/systematic-debugging/SKILL.md",
-      "skillFolderHash": "828c239ac986cc1fc7edd10292f66e4a3640e9c0",
-      "installedAt": "2026-02-12T23:04:43.558Z",
-      "updatedAt": "2026-02-12T23:04:43.558Z"
-    },
-    "test-driven-development": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/test-driven-development/SKILL.md",
-      "skillFolderHash": "817d040d93228719aa21c8cd04ea05717a1cdcbf",
-      "installedAt": "2026-06-18T14:48:08.839Z",
-      "updatedAt": "2026-06-18T14:48:08.839Z"
+      "updatedAt": "2026-12-10T16:09:43.250Z"
     },
     "test-plan-generator": {
+      "installedAt": "2026-11-10T01:31:09.981Z",
+      "skillFolderHash": "aa1deabeb327038cb698cd2d66a9b8a291402d92",
+      "skillPath": "skills/test-plan-generator/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/test-plan-generator/SKILL.md",
-      "skillFolderHash": "aa1deabeb327038cb698cd2d66a9b8a291402d92",
-      "installedAt": "2026-01-26T20:56:20.618Z",
       "updatedAt": "2026-01-26T20:56:20.618Z"
     },
     "test-scaffolding": {
+      "installedAt": "2026-11-10T01:31:09.981Z",
+      "skillFolderHash": "0b27d58fabd974bd08fdd5f5cd3dd6139d86ca44",
+      "skillPath": "skills/test-scaffolding/SKILL.md",
       "source": "kanopi/cms-cultivator",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
-      "skillPath": "skills/test-scaffolding/SKILL.md",
-      "skillFolderHash": "0b27d58fabd974bd08fdd5f5cd3dd6139d86ca44",
-      "installedAt": "2026-01-26T20:56:20.724Z",
       "updatedAt": "2026-01-26T20:56:20.724Z"
     },
-    "using-agent-skills": {
-      "source": "addyosmani/agent-skills",
+    "worktree-manager": {
+      "installedAt": "2026-11-10T01:31:09.981Z",
+      "skillFolderHash": "fae7d71daa924595ebfc81f2c553d29b928f5521",
+      "skillPath": "skills/worktree-manager/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/using-agent-skills/SKILL.md",
-      "skillFolderHash": "c4d585a3a6fe1317c27945a4de8092fbac3259a9",
-      "installedAt": "2026-06-18T14:48:08.937Z",
-      "updatedAt": "2026-06-18T14:48:08.937Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.981Z"
     },
-    "web-to-markdown": {
-      "source": "softaworks/agent-toolkit",
+    "wp-add-skills": {
+      "installedAt": "2026-11-10T01:31:09.982Z",
+      "skillFolderHash": "fefe53e4868e7d8f341b9df9bc54a1849be925d4",
+      "skillPath": "skills/wp-add-skills/SKILL.md",
+      "source": "kanopi/cms-cultivator",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
-      "skillPath": "skills/web-to-markdown/SKILL.md",
-      "skillFolderHash": "8c1f61f08e68d42f3fd365174195c1461eb9d125",
-      "installedAt": "2026-02-12T23:10:06.084Z",
-      "updatedAt": "2026-02-12T23:10:06.084Z"
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-11-10T01:31:09.982Z"
     },
-    "webapp-testing": {
+    "accessibility-checker": {
+      "installedAt": "2026-01-26T20:56:19.507Z",
+      "skillFolderHash": "5d2d2497ca4de29971fd9b6549ece93d44a97f9e",
+      "skillPath": "skills/accessibility-checker/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-01-26T20:56:19.507Z"
+    },
+    "ai-seo": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:22.923Z",
+      "skillFolderHash": "6baeec64eebe745ec593fc8e583575722cf9312d",
+      "skillPath": "skills/ai-seo/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.346Z"
+    },
+    "algorithmic-art": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-02-12T23:14:48.751Z",
+      "skillFolderHash": "4aef6bcad51d058ec32b1acb9da436851863e56e",
+      "skillPath": "skills/algorithmic-art/SKILL.md",
       "source": "anthropics/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/webapp-testing/SKILL.md",
-      "skillFolderHash": "74cb751576f9e9af2aedff47e67861ef26db2dc4",
-      "installedAt": "2026-02-12T23:14:48.843Z",
-      "updatedAt": "2026-02-12T23:14:48.843Z"
+      "updatedAt": "2026-12-10T16:09:43.988Z"
     },
-    "writing-plans": {
+    "analytics": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.021Z",
+      "skillFolderHash": "e4fed4ce18eeceadd271980caa189b981b9faf88",
+      "skillPath": "skills/analytics/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.412Z"
+    },
+    "api-and-interface-design": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:06.634Z",
+      "skillFolderHash": "f5d5abdf47ee8817f71a481eaaff9484bccdeda7",
+      "skillPath": "skills/api-and-interface-design/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.177Z"
+    },
+    "brainstorming": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "installedAt": "2026-02-12T23:04:43.004Z",
+      "skillFolderHash": "ebd5b1afb600976b12a4c07fedd9c408c1e82f97",
+      "skillPath": "skills/brainstorming/SKILL.md",
       "source": "obra/superpowers",
       "sourceType": "github",
       "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/writing-plans/SKILL.md",
-      "skillFolderHash": "cf6f5c8813cf0445276129a5f2b443927b50f645",
+      "updatedAt": "2026-12-10T16:09:45.117Z"
+    },
+    "browser-testing-with-devtools": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:06.743Z",
+      "skillFolderHash": "591b5fcb5be0acb27b8cbc4ce23b57fce761c8c6",
+      "skillPath": "skills/browser-testing-with-devtools/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.210Z"
+    },
+    "ci-cd-and-automation": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:06.850Z",
+      "skillFolderHash": "791404ce5df5d764cb5f947ae317a9d8f39e8a95",
+      "skillPath": "skills/ci-cd-and-automation/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.243Z"
+    },
+    "code-review-and-quality": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:06.960Z",
+      "skillFolderHash": "736de7c492fee8ca992d89add84eb0065f0f4796",
+      "skillPath": "skills/code-review-and-quality/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.290Z"
+    },
+    "code-simplification": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.058Z",
+      "skillFolderHash": "957272f55c03d2aacd8292ee6ee8e74ea33692bb",
+      "skillPath": "skills/code-simplification/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.321Z"
+    },
+    "competitor-profiling": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.117Z",
+      "skillFolderHash": "6fa9dccb8b7a84ab9c4ca7a6f81361c07b19582a",
+      "skillPath": "skills/competitor-profiling/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.475Z"
+    },
+    "competitors": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.214Z",
+      "skillFolderHash": "5a4f9ebb3749ea13682304069fd04853401efae3",
+      "skillPath": "skills/competitors/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.543Z"
+    },
+    "content-strategy": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.315Z",
+      "skillFolderHash": "d6bf4cc907dab82bde0b567192e8678329f26abf",
+      "skillPath": "skills/content-strategy/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.610Z"
+    },
+    "context-engineering": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.158Z",
+      "skillFolderHash": "832e0da13e4f6e786eb245966441905438c38a43",
+      "skillPath": "skills/context-engineering/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.362Z"
+    },
+    "copy-editing": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.414Z",
+      "skillFolderHash": "971a1693d4c7e667d90191eef0de01327a5c4769",
+      "skillPath": "skills/copy-editing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.674Z"
+    },
+    "copywriting": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.509Z",
+      "skillFolderHash": "c786cae5ccd6a1c7b7d06ae9ee5a93e8f11ff2f6",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.737Z"
+    },
+    "daily-meeting-update": {
+      "installedAt": "2026-02-12T23:10:05.471Z",
+      "skillFolderHash": "3760aa83431c441e02b0126bb013e2bfaa6b5441",
+      "skillPath": "skills/daily-meeting-update/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:05.471Z"
+    },
+    "ddev-expert": {
+      "installedAt": "2026-01-26T20:50:33.228Z",
+      "skillFolderHash": "7892c7b7c01cbbc582c9efe04120c8c3d1588b79",
+      "skillPath": ".claude/skills/ddev-expert/SKILL.md",
+      "source": "madsnorgaard/agent-resources",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
+      "updatedAt": "2026-01-26T20:50:33.228Z"
+    },
+    "debugging-and-error-recovery": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.259Z",
+      "skillFolderHash": "2b3752dc81eaffb557c53d8c28894a2171b5f9bb",
+      "skillPath": "skills/debugging-and-error-recovery/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.400Z"
+    },
+    "defuddle": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-05-22T20:12:16.498Z",
+      "skillFolderHash": "e9030ba14bbab9a6607160ef81c9cc4caff68acd",
+      "skillPath": "plugins/obsidian/skills/defuddle/SKILL.md",
+      "source": "kepano/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.324Z"
+    },
+    "deprecation-and-migration": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.359Z",
+      "skillFolderHash": "ec16987cde352dc79e2e291aebec4756040fa30d",
+      "skillPath": "skills/deprecation-and-migration/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.430Z"
+    },
+    "documentation-and-adrs": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.458Z",
+      "skillFolderHash": "8802548e2186b1c32f371d858221b48ba4a0aa48",
+      "skillPath": "skills/documentation-and-adrs/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.460Z"
+    },
+    "doubt-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.559Z",
+      "skillFolderHash": "1355f19cedf0f7b5ff8c49555f66c8263a297484",
+      "skillPath": "skills/doubt-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.503Z"
+    },
+    "drupal-at-your-fingertips": {
+      "commit": "19514f411a710949ff7ab65b01f1027cb832c5d7",
+      "installedAt": "2026-01-26T20:45:59.922Z",
+      "skillFolderHash": "3218de71b40fa03816d88a1cc126750eb2eb1147",
+      "skillPath": "skills/drupal-at-your-fingertips/SKILL.md",
+      "source": "grasmash/drupal-claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.494Z"
+    },
+    "drupal-backend": {
+      "installedAt": "2026-01-26T20:49:19.479Z",
+      "skillFolderHash": "5c50aa3a59c56628d887600d2cf29533c90a1970",
+      "skillPath": "drupal-backend/SKILL.md",
+      "source": "Omedia/drupal-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Omedia/drupal-skill.git",
+      "updatedAt": "2026-01-26T20:49:19.479Z"
+    },
+    "drupal-cache-contexts": {
+      "installedAt": "2026-01-26T20:52:30.392Z",
+      "skillFolderHash": "d5b838c773acfcee33d3bb05e227347acaf959ef",
+      "skillPath": "skills/drupal/cache/drupal-cache-contexts/SKILL.md",
+      "source": "sparkfabrik/sf-awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
+      "updatedAt": "2026-01-26T20:52:30.392Z"
+    },
+    "drupal-cache-debugging": {
+      "installedAt": "2026-01-26T20:52:30.492Z",
+      "skillFolderHash": "b75edea394a2735d46811fd9d235c30b10a589a0",
+      "skillPath": "skills/drupal/cache/drupal-cache-debugging/SKILL.md",
+      "source": "sparkfabrik/sf-awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
+      "updatedAt": "2026-01-26T20:52:30.492Z"
+    },
+    "drupal-cache-maxage": {
+      "installedAt": "2026-01-26T20:52:30.585Z",
+      "skillFolderHash": "33a5fd4af098eedffef4da7cd4dcc341c03199cc",
+      "skillPath": "skills/drupal/cache/drupal-cache-maxage/SKILL.md",
+      "source": "sparkfabrik/sf-awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
+      "updatedAt": "2026-01-26T20:52:30.585Z"
+    },
+    "drupal-cache-tags": {
+      "installedAt": "2026-01-26T20:52:30.678Z",
+      "skillFolderHash": "2147ac1c66439a3218e72c7dac8e4bdea72da9cd",
+      "skillPath": "skills/drupal/cache/drupal-cache-tags/SKILL.md",
+      "source": "sparkfabrik/sf-awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
+      "updatedAt": "2026-01-26T20:52:30.678Z"
+    },
+    "drupal-coding-standards": {
+      "installedAt": "2026-02-12T23:17:09.458Z",
+      "skillFolderHash": "9d1850bc415fe6a5f0a1278f48ed41adfc217153",
+      "skillPath": ".claude/skills/drupal-coding-standards/SKILL.md",
+      "source": "ronaldtebrake/drupal-coding-standards-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ronaldtebrake/drupal-coding-standards-skill.git",
+      "updatedAt": "2026-02-12T23:17:09.458Z"
+    },
+    "drupal-config-mgmt": {
+      "commit": "19514f411a710949ff7ab65b01f1027cb832c5d7",
+      "installedAt": "2026-01-26T20:46:00.021Z",
+      "skillFolderHash": "e2d29b9aa71a59473d503b22aa31cedd6dd99943",
+      "skillPath": "skills/drupal-config-mgmt/SKILL.md",
+      "source": "grasmash/drupal-claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.532Z"
+    },
+    "drupal-contrib-mgmt": {
+      "commit": "19514f411a710949ff7ab65b01f1027cb832c5d7",
+      "installedAt": "2026-01-26T20:46:00.122Z",
+      "skillFolderHash": "dc79081a2dbce7cb37a7faecfaa476acaa3851df",
+      "skillPath": "skills/drupal-contrib-mgmt/SKILL.md",
+      "source": "grasmash/drupal-claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.593Z"
+    },
+    "drupal-contribute-fix": {
+      "commit": "7522511ac0740cfd0a6c73ba74f7e5b7c4cd5613",
+      "installedAt": "2026-01-28T03:18:34.184Z",
+      "skillFolderHash": "7522511ac0740cfd0a6c73ba74f7e5b7c4cd5613",
+      "skillPath": "SKILL.md",
+      "source": "scottfalconer/drupal-contribute-fix",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/scottfalconer/drupal-contribute-fix.git",
+      "updatedAt": "2026-12-10T16:09:45.841Z"
+    },
+    "drupal-ddev": {
+      "commit": "19514f411a710949ff7ab65b01f1027cb832c5d7",
+      "installedAt": "2026-01-26T20:46:00.222Z",
+      "skillFolderHash": "aba7bc3c2ec8e1bd3021372a0b68cb2098770efd",
+      "skillPath": "skills/drupal-ddev/SKILL.md",
+      "source": "grasmash/drupal-claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.641Z"
+    },
+    "drupal-development": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "installedAt": "2026-01-26T21:02:48.779Z",
+      "skillFolderHash": "ccb163a6845c805d2c3a750f376709ffbb1a29ee",
+      "skillPath": "drupal-development/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Mindrally/skills.git",
+      "updatedAt": "2026-12-10T16:09:45.878Z"
+    },
+    "drupal-dynamic-cache": {
+      "installedAt": "2026-01-26T20:52:30.776Z",
+      "skillFolderHash": "c3423cf4e602cef396a7e7fbfb413976a2c6984e",
+      "skillPath": "skills/drupal/cache/drupal-dynamic-cache/SKILL.md",
+      "source": "sparkfabrik/sf-awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
+      "updatedAt": "2026-01-26T20:52:30.776Z"
+    },
+    "drupal-expert": {
+      "commit": "0f070bd3e6dc70686828494abec17065420951aa",
+      "installedAt": "2026-01-26T20:50:33.326Z",
+      "skillFolderHash": "4e9cd8a84489183112eb84f54fb51e8eadb28ee3",
+      "skillPath": ".claude/skills/drupal-expert/SKILL.md",
+      "source": "madsnorgaard/agent-resources",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
+      "updatedAt": "2026-12-10T16:09:45.307Z"
+    },
+    "drupal-frontend": {
+      "installedAt": "2026-01-26T20:49:19.576Z",
+      "skillFolderHash": "f2b1a05bde38236abdaf48ba2fb06b58b66ccc28",
+      "skillPath": "drupal-frontend/SKILL.md",
+      "source": "Omedia/drupal-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Omedia/drupal-skill.git",
+      "updatedAt": "2026-01-26T20:49:19.576Z"
+    },
+    "drupal-intent-testing": {
+      "installedAt": "2026-02-03T12:50:46.245Z",
+      "skillFolderHash": "f5f3cb1662689f17fd0d9b855b7653b9b95401d6",
+      "skillPath": "SKILL.md",
+      "source": "scottfalconer/drupal-intent-testing",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/scottfalconer/drupal-intent-testing.git",
+      "updatedAt": "2026-02-03T12:50:46.245Z"
+    },
+    "drupal-issue-queue": {
+      "commit": "3c033247d5f85b8617775e5d913205153390f854",
+      "installedAt": "2026-02-03T12:51:10.727Z",
+      "skillFolderHash": "3c033247d5f85b8617775e5d913205153390f854",
+      "skillPath": "SKILL.md",
+      "source": "scottfalconer/drupal-issue-queue",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/scottfalconer/drupal-issue-queue.git",
+      "updatedAt": "2026-12-10T16:09:46.079Z"
+    },
+    "drupal-lazy-builders": {
+      "installedAt": "2026-01-26T20:52:30.868Z",
+      "skillFolderHash": "86f8a4eacd402134c32ee74f4226faaf12f2d1af",
+      "skillPath": "skills/drupal/cache/drupal-lazy-builders/SKILL.md",
+      "source": "sparkfabrik/sf-awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
+      "updatedAt": "2026-01-26T20:52:30.868Z"
+    },
+    "drupal-migration": {
+      "installedAt": "2026-01-26T20:50:33.422Z",
+      "skillFolderHash": "122bb8d1aafbc352550ccd0994bc04912992238b",
+      "skillPath": ".claude/skills/drupal-migration/SKILL.md",
+      "source": "madsnorgaard/agent-resources",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
+      "updatedAt": "2026-01-26T20:50:33.422Z"
+    },
+    "drupal-security": {
+      "installedAt": "2026-01-26T20:50:33.518Z",
+      "skillFolderHash": "b1c3a2f5e676ebffdb7b1f19440fddf029a0c878",
+      "skillPath": ".claude/skills/drupal-security/SKILL.md",
+      "source": "madsnorgaard/agent-resources",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/madsnorgaard/agent-resources.git",
+      "updatedAt": "2026-01-26T20:50:33.518Z"
+    },
+    "drupal-tooling": {
+      "installedAt": "2026-01-26T20:49:19.696Z",
+      "skillFolderHash": "cdd0c972f637e50b5bff96cbb5b3c65b1314a21d",
+      "skillPath": "drupal-tooling/SKILL.md",
+      "source": "Omedia/drupal-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Omedia/drupal-skill.git",
+      "updatedAt": "2026-01-26T20:49:19.696Z"
+    },
+    "executing-plans": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "installedAt": "2026-02-12T23:04:43.098Z",
+      "skillFolderHash": "3a8438d91d9340747ffd985fdbcfe7238d6e1e57",
+      "skillPath": "skills/executing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-10T16:09:45.151Z"
+    },
+    "figma-integration": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "installedAt": "2026-01-26T21:02:48.884Z",
+      "skillFolderHash": "1b8b5011dfccd92c4deb550c3f90166073a7f870",
+      "skillPath": "figma-integration/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Mindrally/skills.git",
+      "updatedAt": "2026-12-10T16:09:45.916Z"
+    },
+    "find-skills": {
+      "commit": "2e23a462e251c5a93cb136196e6b01be07e3e748",
+      "installedAt": "2026-01-26T23:06:01.293Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-12-10T16:09:46.086Z"
+    },
+    "finishing-a-development-branch": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "installedAt": "2026-02-12T23:04:43.190Z",
+      "skillFolderHash": "3b1205aa5038c71946077dd63b9e71b447729e70",
+      "skillPath": "skills/finishing-a-development-branch/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-10T16:09:45.176Z"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-02-12T23:14:48.973Z",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-10T16:09:44.026Z"
+    },
+    "frontend-ui-engineering": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.657Z",
+      "skillFolderHash": "93a0db2536c0547c564573ae169c461bebdc3b0f",
+      "skillPath": "skills/frontend-ui-engineering/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.545Z"
+    },
+    "git-workflow-and-versioning": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.757Z",
+      "skillFolderHash": "04ffa0aec0cc270cf41fe837640f576ab85d8a44",
+      "skillPath": "skills/git-workflow-and-versioning/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.595Z"
+    },
+    "html": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "installedAt": "2026-01-26T21:02:49.078Z",
+      "skillFolderHash": "6dd289b3485ce6d34ddac5d29f1474d9cca197a2",
+      "skillPath": "html/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Mindrally/skills.git",
+      "updatedAt": "2026-12-10T16:09:45.956Z"
+    },
+    "htmx": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "installedAt": "2026-01-26T21:02:48.980Z",
+      "skillFolderHash": "91d54b33dd152296d9a8b9203011906fd6d03254",
+      "skillPath": "htmx/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Mindrally/skills.git",
+      "updatedAt": "2026-12-10T16:09:45.995Z"
+    },
+    "http-cache-tools": {
+      "installedAt": "2026-01-26T20:52:30.964Z",
+      "skillFolderHash": "6d5c43f57128cbfe073fa7696792ad70dc10e1be",
+      "skillPath": "skills/drupal/cache/http-cache-tools/SKILL.md",
+      "source": "sparkfabrik/sf-awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/sparkfabrik/sf-awesome-copilot.git",
+      "updatedAt": "2026-01-26T20:52:30.964Z"
+    },
+    "humanizer": {
+      "installedAt": "2026-02-12T23:10:06.285Z",
+      "skillFolderHash": "004c1998fffe4d5cd4535123d65cf9fb1a107b64",
+      "skillPath": "skills/humanizer/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:06.285Z"
+    },
+    "idea-refine": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.854Z",
+      "skillFolderHash": "0c75c3e2a5c7579c2f40491963375a00acdb8d42",
+      "skillPath": "skills/idea-refine/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.652Z"
+    },
+    "image": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.608Z",
+      "skillFolderHash": "d730daf24ea32893c8455396b2b34d2dea7f947e",
+      "skillPath": "skills/image/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.794Z"
+    },
+    "incremental-implementation": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:07.955Z",
+      "skillFolderHash": "14b65b99ad49530423806aaef3a18d0497a7bf5b",
+      "skillPath": "skills/incremental-implementation/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.691Z"
+    },
+    "interview-me": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.055Z",
+      "skillFolderHash": "2a391376521dee060881b7edc676e58a564616f2",
+      "skillPath": "skills/interview-me/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.720Z"
+    },
+    "ivangrynenko-cursorrules-drupal": {
+      "commit": "19514f411a710949ff7ab65b01f1027cb832c5d7",
+      "installedAt": "2026-01-26T20:46:00.367Z",
+      "skillFolderHash": "28a8c84ff514fcf96222c7571f46dfd354e62b83",
+      "skillPath": "skills/ivangrynenko-cursorrules-drupal/SKILL.md",
+      "source": "grasmash/drupal-claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/grasmash/drupal-claude-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.697Z"
+    },
+    "jira": {
+      "installedAt": "2026-02-12T23:10:05.573Z",
+      "skillFolderHash": "c727e041f8c55d018d6dd97a871b8ff2572dafe5",
+      "skillPath": "skills/jira/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:05.573Z"
+    },
+    "last30days": {
+      "commit": "718f3e3d9f230d06ae7da0d45cfeabc2a97298f1",
+      "installedAt": "2026-06-15T23:39:54.241Z",
+      "skillFolderHash": "6b900c832938a23429511a0bd16e5127da6157bd",
+      "skillPath": "skills/last30days/SKILL.md",
+      "source": "mvanhorn/last30days-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mvanhorn/last30days-skill.git",
+      "updatedAt": "2026-12-10T16:09:46.876Z"
+    },
+    "lesson-learned": {
+      "installedAt": "2026-02-12T23:10:06.186Z",
+      "skillFolderHash": "6ab6847ffef7f50b70aa1d637c75a167387b6c7f",
+      "skillPath": "skills/lesson-learned/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:06.186Z"
+    },
+    "mermaid-diagrams": {
+      "installedAt": "2026-02-12T23:10:05.782Z",
+      "skillFolderHash": "1b7a962715838d762fe4b34701d797d1d57496cd",
+      "skillPath": "skills/mermaid-diagrams/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:05.782Z"
+    },
+    "observability-and-instrumentation": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.156Z",
+      "skillFolderHash": "4bc76abba5f1da6938e3c9026dbd27dc33db053f",
+      "skillPath": "skills/observability-and-instrumentation/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.760Z"
+    },
+    "obsidian-cli": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-05-22T20:12:16.597Z",
+      "skillFolderHash": "7895d744e94b22beeac2174a3fbe0835420f3697",
+      "skillPath": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
+      "source": "kepano/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.340Z"
+    },
+    "obsidian-markdown": {
+      "commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+      "installedAt": "2026-05-22T20:12:16.690Z",
+      "skillFolderHash": "9b92de4889980e903edfa2865f3401d08d782c3e",
+      "skillPath": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+      "source": "kepano/obsidian-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.367Z"
+    },
+    "pdf": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-02-12T23:11:53.735Z",
+      "skillFolderHash": "ff7f37394819e5fa311324f953e3c0053a12309d",
+      "skillPath": "skills/pdf/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-10T16:09:44.092Z"
+    },
+    "performance-analyzer": {
+      "installedAt": "2026-01-26T20:56:20.328Z",
+      "skillFolderHash": "22270154bea7c94be0570236f102a8dd8950975e",
+      "skillPath": "skills/performance-analyzer/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-01-26T20:56:20.328Z"
+    },
+    "performance-optimization": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.253Z",
+      "skillFolderHash": "c831870d50f898dceef150129045387faf2f4cbc",
+      "skillPath": "skills/performance-optimization/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.803Z"
+    },
+    "planning-and-task-breakdown": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.350Z",
+      "skillFolderHash": "78a685ef05e26464f612b8b08415878cd086cf58",
+      "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.842Z"
+    },
+    "playwright-cli": {
+      "commit": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+      "installedAt": "2026-02-05T20:48:11.900Z",
+      "skillFolderHash": "71f119025d351ebceafd3cca904f761a5d99ff6b",
+      "skillPath": "skills/playwright-cli/SKILL.md",
+      "source": "microsoft/playwright-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/microsoft/playwright-cli.git",
+      "updatedAt": "2026-12-10T16:09:46.930Z"
+    },
+    "professional-communication": {
+      "installedAt": "2026-02-12T23:10:05.885Z",
+      "skillFolderHash": "a131460b559752fae7756380394d7e21f7c0db6a",
+      "skillPath": "skills/professional-communication/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:05.885Z"
+    },
+    "receiving-code-review": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "installedAt": "2026-02-12T23:04:43.293Z",
+      "skillFolderHash": "b5e154fc3ec7a6a0b1e710eebacc2168620cc428",
+      "skillPath": "skills/receiving-code-review/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-10T16:09:45.201Z"
+    },
+    "requesting-code-review": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "installedAt": "2026-02-12T23:04:43.384Z",
+      "skillFolderHash": "f4a6749898702895ea4fd57c7f186cf43205b99a",
+      "skillPath": "skills/requesting-code-review/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-10T16:09:45.226Z"
+    },
+    "requirements-clarity": {
+      "installedAt": "2026-02-12T23:10:05.982Z",
+      "skillFolderHash": "88157583b20b296c8eaa3808af3dd3d669d73ce0",
+      "skillPath": "skills/requirements-clarity/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:05.982Z"
+    },
+    "sass-best-practices": {
+      "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+      "installedAt": "2026-01-26T21:02:49.211Z",
+      "skillFolderHash": "4f29c7f8837e48a3dd74662e5792a799d323a567",
+      "skillPath": "sass-best-practices/SKILL.md",
+      "source": "Mindrally/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Mindrally/skills.git",
+      "updatedAt": "2026-12-10T16:09:46.039Z"
+    },
+    "security-and-hardening": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.448Z",
+      "skillFolderHash": "9aa16796040a4553100b41a130e1b55e31f1d1ef",
+      "skillPath": "skills/security-and-hardening/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.885Z"
+    },
+    "security-scanner": {
+      "installedAt": "2026-01-26T20:56:20.520Z",
+      "skillFolderHash": "f773d5fbe644817528bea26cc126325fca063de7",
+      "skillPath": "skills/security-scanner/SKILL.md",
+      "source": "kanopi/cms-cultivator",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kanopi/cms-cultivator.git",
+      "updatedAt": "2026-01-26T20:56:20.520Z"
+    },
+    "seo-audit": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.709Z",
+      "skillFolderHash": "190fac10ee2311073d7018f4506bceb2b386919e",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.869Z"
+    },
+    "shipping-and-launch": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.546Z",
+      "skillFolderHash": "a208596c335cee379853b4d2846a972ec921fe98",
+      "skillPath": "skills/shipping-and-launch/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.935Z"
+    },
+    "site-architecture": {
+      "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+      "installedAt": "2026-05-22T19:54:23.804Z",
+      "skillFolderHash": "de326b9e37ddbc579e9fe49f5331316c9dcf864c",
+      "skillPath": "skills/site-architecture/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills.git",
+      "updatedAt": "2026-12-10T16:09:43.938Z"
+    },
+    "source-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.643Z",
+      "skillFolderHash": "6dc5f4dc875a4fcd7829fd4eb4c75c43a729bfe0",
+      "skillPath": "skills/source-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.966Z"
+    },
+    "spec-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.742Z",
+      "skillFolderHash": "1897c29ed4dcf99aa9fa89545ba0437572bc5b48",
+      "skillPath": "skills/spec-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:44.996Z"
+    },
+    "systematic-debugging": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "installedAt": "2026-02-12T23:04:43.558Z",
+      "skillFolderHash": "774f23e27e35cb0a89ede39156e7b079fbb84190",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-10T16:09:45.265Z"
+    },
+    "test-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.839Z",
+      "skillFolderHash": "bcd143425480f3ee2740e4fbdf3bb6d5d29c915d",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.033Z"
+    },
+    "using-agent-skills": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "installedAt": "2026-06-18T14:48:08.937Z",
+      "skillFolderHash": "e85d7eed879eba506ce48b8c014b903b2359a686",
+      "skillPath": "skills/using-agent-skills/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-10T16:09:45.071Z"
+    },
+    "web-to-markdown": {
+      "installedAt": "2026-02-12T23:10:06.084Z",
+      "skillFolderHash": "8c1f61f08e68d42f3fd365174195c1461eb9d125",
+      "skillPath": "skills/web-to-markdown/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/softaworks/agent-toolkit.git",
+      "updatedAt": "2026-02-12T23:10:06.084Z"
+    },
+    "webapp-testing": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-02-12T23:14:48.843Z",
+      "skillFolderHash": "5ffb7dc66b9fd4c25c3e400a4c00da99a349b714",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-10T16:09:44.144Z"
+    },
+    "writing-plans": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "installedAt": "2026-02-12T23:04:43.651Z",
-      "updatedAt": "2026-02-12T23:04:43.651Z"
+      "skillFolderHash": "cc97fa00eb2ccd4f283e34eb2ba06a48e1e679f7",
+      "skillPath": "skills/writing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-12-10T16:09:45.291Z"
     }
   },
-  "dismissed": {
-    "findSkillsPrompt": true
-  }
+  "version": 3
 }
