@@ -103,6 +103,11 @@ if [ -d ~/.zsh/completions ]; then
   fpath=(~/.zsh/completions $fpath)
 fi
 
+# GNU stty can fail when restoring macOS terminal settings during OMZ updates.
+if [[ "$OSTYPE" == darwin* ]]; then
+  alias stty=/bin/stty
+fi
+
 source $ZSH/oh-my-zsh.sh
 
 # User configuration
