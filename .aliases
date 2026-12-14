@@ -71,7 +71,21 @@
   alias blocking='lsof +fg +D /Volumes/$1 | grep -v EVO'
 
 # Miscellaneous preferences
-  alias diff='diff -u'                       # default to unified diff format
+  # Use delta interactively; `command diff` bypasses this wrapper.
+  unalias diff 2>/dev/null || true
+  diff() (
+    if ! command -v delta >/dev/null 2>&1; then
+      printf '%s\n' 'diff: delta was not found; using regular diff. Install it with: brew install git-delta' >&2
+      command diff -u "$@"
+    elif [ -t 1 ]; then
+      # Keep pipefail local to this invocation in both bash and zsh.
+      set -o pipefail
+      command diff -u "$@" | command delta
+    else
+      command diff -u "$@"
+    fi
+  )
+  alias rawdiff='command diff -u'
   alias less='less -r'                       # raw control characters
 
 # Web Developer shortcuts
